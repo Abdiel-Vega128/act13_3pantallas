@@ -108,6 +108,11 @@ class HomePage extends StatelessWidget {
               "cada ingrediente es seleccionado con pasión.",
               style: TextStyle(fontSize: 16),
             ),
+            const SizedBox(height: 20),
+            const Text(
+              "Nuestro chef, con más de 20 años de experiencia en la cocina tradicional italiana, ha diseñado un menú que te transportará a las calles de Roma, Florencia y Nápoles. No te pierdas nuestras especialidades de la casa, como el Risotto al Funghi Porcini, la Lasagna della Nonna y el Tiramisú casero.",
+              style: TextStyle(fontSize: 16),
+            ),
           ],
         ),
       ),
